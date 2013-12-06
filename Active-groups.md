@@ -2,9 +2,10 @@
 
 ## Groups in a particular physical place in the world
 
-[[Group: London, UK]]
+* [[Group: London, UK]]
+* [[Group: Boulder, USA]]
 
 ## Groups for a specific project or activity
 
-[[Group: Interview Geeks]]
-[[Group: Core Marketing]]
+* [[Group: Interview Geeks]]
+* [[Group: Core Marketing]]
