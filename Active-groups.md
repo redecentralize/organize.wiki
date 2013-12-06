@@ -7,5 +7,5 @@
 
 ## Groups for a specific project or activity
 
-* [[Group: interview geeks]]
-* [[Group: core marketing]]
+* [[Group: Interview Geeks]]
+* [[Group: Core Marketing]]
