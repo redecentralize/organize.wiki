@@ -9,3 +9,4 @@ Controls all of our necessarily central marketing tools - domain names, Twitter 
 
 ## Issues
 
+How do we give access to Mailchimp list to other groups efficiently?
