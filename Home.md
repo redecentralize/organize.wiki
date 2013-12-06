@@ -1,5 +1,3 @@
-## What's this wiki for?
-
 This is where the swarm of people that comprise Redecentralize.org organize ourselves.
 
 Start out by joining one of the [Active Groups]. These can be specific to a geography (e.g. Boulder, CO), or they can be 
