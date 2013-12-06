@@ -1,6 +1,6 @@
 This is where the swarm of people that comprise Redecentralize.org organize ourselves.
 
-Start out by joining one of the [[Active Groups]]. These can be specific to a geography (e.g. Boulder, CO), or they can be 
+Start out by joining one of the [[Active Groups]]. These are either specific to a geography (e.g. [[Group: Boulder, CO]]), or a specific project or function (e.g. [[Group: Interview Geeks]]).
 
 
 ## Rules for adding to the intranet
