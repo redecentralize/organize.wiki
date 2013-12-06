@@ -1,4 +1,4 @@
-**Very important: ** To make a group, edit this wiki.
+**Very important:** To join a group or make a group, simply edit this wiki. That is all.
 
 ## Groups in a particular physical place in the world
 
