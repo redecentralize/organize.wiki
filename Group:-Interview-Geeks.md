@@ -6,8 +6,8 @@ The interviews appear <a href="http://redecentralize.org/interviews">on our webs
 
 ## People
 
-Francis and Ira do interviews.
-Ira is getting transcripts added.
+* Francis and Ira do interviews.
+* Ira is getting transcripts added.
 
 ## Issues
 
