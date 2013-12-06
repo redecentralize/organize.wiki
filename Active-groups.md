@@ -6,4 +6,4 @@
 
 ## Groups for a specific project or activity
 
-[[Group: Interview geeks]]
+[[Group: Interview Geeks]]
