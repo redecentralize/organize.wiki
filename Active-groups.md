@@ -4,6 +4,7 @@
 
 * [[Group: London, UK]]
 * [[Group: Boulder, USA]]
+* [[Group: Valencia, Spain]]
 
 ## Groups for a specific project or activity
 
