@@ -6,6 +6,9 @@ Controls all of our necessarily central marketing tools - domain names, Twitter 
 
 ## People
 
+Ira and Francis have the Twitter and Mailchimp logins
+Francis registered the domain name
+Ross has redecentralize.net which hosts the videos
 
 ## Issues
 
