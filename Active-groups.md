@@ -2,11 +2,14 @@
 
 ## Groups in a particular physical place in the world
 
-* [[Group: London, UK]]
-* [[Group: Boulder, USA]]
-* [[Group: Valencia, Spain]]
+* [[London, UK]]
+* [[Boulder, USA]]
+* [[Valencia, Spain]]
 
 ## Groups for a specific project or activity
 
-* [[Group: Interview Geeks]]
+* [[Interviews]]
+* [[Assessing projects]]
+* [[Translations]]
+* [[Blog posts]]
 * [[Group: Core Marketing]]
