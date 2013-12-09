@@ -5,6 +5,7 @@
 * [[London, UK]]
 * [[Boulder, USA]]
 * [[Valencia, Spain]]
+* [[Montreal, Canada]]
 
 ## Groups for a specific project or activity
 
