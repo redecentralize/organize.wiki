@@ -1,0 +1,9 @@
+## Mission
+To connect with individuals interested in decentralization technology, to promote the adoption of decentralized tech in the local community and tech orgs, and to aid in the development of such tools in the local area.
+
+## People
+Jacob Cook ([Github](https://github.com/jacook), [Contact](mailto:jacob@jcook.cc))
+
+## Issues
+* Finding eager participants (contact Jacob above if you are interested in starting a meetup)
+* TBA
