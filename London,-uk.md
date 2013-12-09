@@ -1,7 +1,9 @@
 ### Mission
+To connect, discuss, learn and scheme all things decentralized! 
 
 ### People
-Currently London meetups are organised by Ira ([shevski](https://github.com/shevski)). Next one on 7th Jan.
+Organised by Ira ([shevski](https://github.com/shevski)). Next one on 7th Jan.
+Want to help? Get in touch!
 
 ### Issues
-None
+add here?
