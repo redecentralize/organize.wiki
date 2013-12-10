@@ -3,6 +3,7 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 ## Groups in a particular physical place in the world
 
 * [[London, UK]]
+* [[Liverpool, UK]]
 * [[Boulder, USA]]
 * [[Valencia, Spain]]
 * [[Montreal, Canada]]
