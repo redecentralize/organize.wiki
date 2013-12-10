@@ -1,5 +1,5 @@
 ### Mission
-Decentralizing the network, including the North-West of England. 
+Decentralizing the network, from the North-West of England. 
 
 ### People
 * Francis Irving ([frabcus](https://twitter.com/frabcus), francis@flourish.org)
