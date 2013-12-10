@@ -7,6 +7,8 @@
 * [[Valencia, Spain]]
 * [[Montreal, Canada]]
 
+(add a new entry here to find others to meet where you are)
+
 ## Groups for a specific project or activity
 
 * [[Interviews]]
