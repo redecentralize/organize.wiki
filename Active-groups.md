@@ -7,7 +7,7 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 * [[Valencia, Spain]]
 * [[Montreal, Canada]]
 
-(add a new entry here to find others to meet where you are)
+(add a new entry here to find others in your city or area)
 
 ## Groups for a specific project or activity
 
