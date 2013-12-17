@@ -7,6 +7,7 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 * [[Boulder, USA]]
 * [[Valencia, Spain]]
 * [[Montreal, Canada]]
+* [[Cape Town, South Africa]]
 
 (add a new entry here to find others in your city or area)
 
