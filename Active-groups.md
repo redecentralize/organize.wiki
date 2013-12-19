@@ -8,6 +8,7 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 * [[Valencia, Spain]]
 * [[Montreal, Canada]]
 * [[Cape Town, South Africa]]
+* [[Paris, France]]
 
 (add a new entry here to find others in your city or area)
 
