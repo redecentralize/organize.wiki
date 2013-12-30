@@ -9,7 +9,11 @@ The aim is to summarise and help improve the overall level of understanding of t
 * Ross technical stuff
 * Lots of people writing posts
 
-## Posts
+## Written posts
+
+* MikedePlume on the 3rd December Redecentralize meetup
+
+## Possible posts
 
 * [[Decentralisation and Generative Systems]]
    A possible way of thinking about projects and plans in the context of decentralisation.
