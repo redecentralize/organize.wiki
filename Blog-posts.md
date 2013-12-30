@@ -15,6 +15,8 @@ The aim is to summarise and help improve the overall level of understanding of t
 
 ## Possible posts
 
+* Danny Knestaut on his own experience of replacing Google services with decentralized alternatives (aiming for 2nd January 2014)
+
 * [[Decentralisation and Generative Systems]]
    A possible way of thinking about projects and plans in the context of decentralisation.
    Mike Sandford - 18/12/2013
