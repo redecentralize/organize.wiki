@@ -41,11 +41,11 @@
 
 # Administrative 
 
-**Keepers of the domains** are Francis Irving and Ross Jones. Ensure unique assets like our domain names are registered and renewed and configured in a useful way.
+**Keepers of the domains** are **Francis Irving** and **Ross Jones**. Ensure unique assets like our domain names are registered and renewed and configured in a useful way.
 
-**Sysadmin in chief** is Ross Jones. Ensures we have suitable computer infrastructure for everything we do.
+**Sysadmin in chief** is **Ross Jones**. Ensures we have suitable computer infrastructure for everything we do.
 
-**Keepers of SaaS accounts** are Francis Irving and Irina Bolychevsky. If you need to get into our Mailchimp or Twitter account, or whatever, they should both make sure you can (or if you're an attacker, can't!).
+**Keepers of SaaS accounts** are **Francis Irving** and **Irina Bolychevsky**. If you need to get into our Mailchimp or Twitter account, or whatever, they should both make sure you can (or if you're an attacker, can't!).
 
 
 
