@@ -52,7 +52,7 @@ So that you can just get on and do it, it's useful to know who has taken regular
 
 **Keepers of SaaS accounts** are **Francis Irving** and **Irina Bolychevsky**. If you need to get into our Mailchimp or Twitter account, or whatever, they should both make sure you can (or if you're an attacker, can't!).
 
-**Three founders** are **Francis Irving**, **Irina Bolychevsky** and *Ross Jones**. General leadership. Responsible for anything else that nobody takes responsibility for.
+**Three founders** are **Francis Irving**, **Irina Bolychevsky** and **Ross Jones**. General leadership. Responsible for anything else that nobody takes responsibility for.
 
 **Coherer of the vision** is vacant. One person to hold the flag up as to what the swarm is for. No, it can't be by consensus, or it won't be well designed and decisive. Yes, in a voluntary swarm anyone can leave at any time, so it has to be aiming for the best. Read the book [Swarmwise](http://p2pfoundation.net/Swarmwise) if you want to understand why in full. 
 
