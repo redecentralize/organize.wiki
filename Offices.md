@@ -4,6 +4,8 @@ So that you can just get on and do it, it's useful to know who has taken regular
 
 # Learning
 
+## Bunny
+
 **Alternative internet project list maintainer** is **Ross Jones**. Maintains [this list](https://github.com/redecentralize/alternative-internet). In charge of its format and keeping it up to date with pull requests.
 
 **Interview coordinator** is vacant. Makes sure new interviews come out regularly, that they're all on suitable subjects.
