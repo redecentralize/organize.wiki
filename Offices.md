@@ -1,6 +1,6 @@
 Redecentralize.org is a [swarm](http://falkvinge.net/2013/02/14/swarmwise-the-tactical-manual-to-changing-the-world-chapter-one/). That means you can do whatever you like to help it - just get on and do it.
 
-So that you can just get on and do it, it's useful to know who has taken regular responsibility for particular things. This page lists such positions, and who currently fills them. Contact hello@redecentralize.org to add yourself.
+So that you can just get on and do it, it's useful to know who has taken regular responsibility for particular things. This page lists such positions, and who currently fills them. If you want to do a job, just start doing it, and contact hello@redecentralize.org to let us know.
 
 # Learning
 
