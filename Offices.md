@@ -4,7 +4,7 @@
 
 **Interview coordinator** is vacant. Makes sure new interviews come out regularly, that they're all on suitable subjects.
 
-**Interviewers** are **Ira Bolychevsky**, **Francis Irving**, vacant. Make contact with suitable people to interview, arrange times, and conduct interviews with them.
+**Interviewers** are **Ira Bolychevsky**, **Francis Irving** and vacant. Make contact with suitable people to interview, arrange times, and conduct interviews with them.
 
 **Transcript maestro** is vacant. Make sure all videos on the site have text transcripts.
 
@@ -13,7 +13,7 @@
 
 **Social media wrangler** is vacant. Communicate what we're doing via Twitter and other suitable places. Build an audience, boost everything happening at Redecentralize.org and all the projects.
 
-**Newsletter editor** is vacant. Sends out a regular newsletter on mailchimp
+**Newsletter editor** is vacant. Sends out a regular newsletter on Mailchimp. Make sure it is well written and useful. Keep up to date with people who have events, news and so on to announce.
 
 **Blog editor** is vacant. 
 
