@@ -16,3 +16,4 @@ The aim is to summarise and help improve the overall level of understanding of t
 ## Possible posts
 
 * Danny Knestaut on his own experience of replacing Google services with decentralized alternatives (aiming for 2nd January 2014)
+* Ira on 'why redecentralize' AKA how to get your friends and family to care
