@@ -1,6 +1,6 @@
 # Learning
 
-**Alternative internet project list maintainer** is **Ross Jones**. Maintains [this list](https://github.com/redecentralize/alternative-internet), particularly keeping up to date with pull requests.
+**Alternative internet project list maintainer** is **Ross Jones**. Maintains [this list](https://github.com/redecentralize/alternative-internet). In charge of its format and keeping it up to date with pull requests.
 
 **Interview coordinator** is vacant. Makes sure new interviews come out regularly, that they're all on suitable subjects.
 
@@ -13,11 +13,31 @@
 
 **Social media wrangler** is vacant. Communicate what we're doing via Twitter and other suitable places. Build an audience, boost everything happening at Redecentralize.org and all the projects.
 
-**Local group inspirer** is vacant. Keep everyone who organises local groups (i.e. in particular cities) happy, and nurture new people who want to start new local groups.
-
 **Newsletter editor** is vacant. Sends out a regular newsletter on mailchimp
 
 **Blog editor** is vacant. 
+
+
+# Meetups
+
+**Local group inspirer in chief** is vacant. Keep everyone who organises local groups (i.e. in particular cities) happy, and nurture new people who want to start new local groups.
+
+**Coordinator, Europe** is vacant. Keep everyone organizing local groups in this region happy, and arrange other events in the area.
+
+**Coordinator, Africa** is vacant
+
+**Coordinator, Middle East** is vacant
+
+**Coordinator, North America** is vacant
+
+**Coordinator, South America** is vacant
+
+**Coordinator, East Asia** is vacant
+
+**Coordinator, South Asia** is vacant
+
+**Annual conference Impresario** is vacant. Organizes the annual Redecentralize.org conference. Perhaps in Iceland.
+
 
 # Administrative 
 
