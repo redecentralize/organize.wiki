@@ -1,13 +1,30 @@
 
 
-# Research
+# Learning about decentralization projects
 
-* **Alternative internet project list manager** is **Ross Jones**. Maintains [this list](https://github.com/redecentralize/alternative-internet), particularly keeping up to date with pull requests.
+**Alternative internet project list manager** is **Ross Jones**. Maintains [this list](https://github.com/redecentralize/alternative-internet), particularly keeping up to date with pull requests.
+
+**Interview coordinator** is **Francis Irving**. Makes sure new interviews come out regularly
+
+**Interviewers** are **Ira Bolychevsky**, **Francis Irving*, vacant. Make contact with suitable people to interview, arrange times, and conduct interviews with them.
+
+**Transcript maestro** is vacant. Make sure all videos on the site have text transcripts.
 
 
-# Publicity / marketing
+# Publicising decentralization
 
-* **Social media wrangler** is vacant. Makes sure our Twitter and other social media presence is up to date.
+**Social media wrangler** is vacant. Communicate what we're doing via Twitter and other suitable places. Build an audience, boost everything happening at Redecentralize.org and all the projects.
 
-* **Local group inspirer** is vacant. Keep everyone who organises local groups (i.e. in particular cities) happy, and nurture new people who want to start new local groups.
+**Local group inspirer** is vacant. Keep everyone who organises local groups (i.e. in particular cities) happy, and nurture new people who want to start new local groups.
+
+**Newsletter editor** is vacant. Sends out a regular newsletter on mailchimp
+
+# Administrative 
+
+**Keepers of the domains** are Francis Irving and Ross Jones.
+
+
+
+
+
 
