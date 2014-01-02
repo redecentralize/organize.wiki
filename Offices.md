@@ -1,11 +1,10 @@
-
 # Learning
 
 **Alternative internet project list maintainer** is **Ross Jones**. Maintains [this list](https://github.com/redecentralize/alternative-internet), particularly keeping up to date with pull requests.
 
 **Interview coordinator** is vacant. Makes sure new interviews come out regularly, that they're all on suitable subjects.
 
-**Interviewers** are **Ira Bolychevsky**, **Francis Irving*, vacant. Make contact with suitable people to interview, arrange times, and conduct interviews with them.
+**Interviewers** are **Ira Bolychevsky**, **Francis Irving**, vacant. Make contact with suitable people to interview, arrange times, and conduct interviews with them.
 
 **Transcript maestro** is vacant. Make sure all videos on the site have text transcripts.
 
