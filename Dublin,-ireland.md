@@ -1,0 +1,1 @@
+Interested in redecentralising the web from Dublin, Ireland? Don't need permission, let's do this.
