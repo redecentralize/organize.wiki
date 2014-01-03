@@ -14,3 +14,6 @@ Good idea for a sub-meet at bitcoin Dublin. See you there.
 
 __@No9 :__ 
 OK also setup [decentralizedub on the twitters](https://twitter.com/decentralizedub) 
+
+__@minuteman3 :__
+[bitcoin](http://www.meetup.com/Bitcoin-Dublin/) is the middle of exams for me so I'll probably skip that, I'd be interested in a more general group though.
