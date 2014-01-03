@@ -7,3 +7,7 @@ I was thinking of going to [bitcoin](http://www.meetup.com/Bitcoin-Dublin/) and 
 Or we could hook up separately 
 
 I am based at Pearse Street so if anyone wants a coffee just shout. 
+
+__@paulmwatson :__
+
+Good idea for a sub-meet at bitcoin Dublin. See you there.
