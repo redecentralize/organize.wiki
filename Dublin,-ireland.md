@@ -11,3 +11,6 @@ I am based at Pearse Street so if anyone wants a coffee just shout.
 __@paulmwatson :__
 
 Good idea for a sub-meet at bitcoin Dublin. See you there.
+
+__@No9 :__ 
+OK also setup [decentralizedub on the twitters](https://twitter.com/decentralizedub) 
