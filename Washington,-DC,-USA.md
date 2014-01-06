@@ -10,7 +10,7 @@ What we could do:
   * self-hosting and encrypting email
   * setting up self-hosted alternatives to cloud services (e.g. [Piwik](http://piwik.org/) for analytics, [Tarsnap](http://www.tarsnap.com/) for backups, [Etherpad Lite](https://github.com/ether/etherpad-lite) for collaboration)
   * even just registering domains and setting up a simple website for yourself
-* Having people speak about their projects and the issues they face
+* Having people speak about their projects
 * Usability testing, both informal and formal
 * Raising money for scholarships to send the right people to conferences and speaking opportunities
 * Being a base of support for people trying to support themselves working full-time on decentralized tech (for example, [ArkOS](https://fund.arkos.io/) or [Mailpile](http://www.mailpile.is/))
