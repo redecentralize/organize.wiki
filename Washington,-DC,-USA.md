@@ -2,7 +2,7 @@
 
 I'm interested in starting a group on DC'd tech in DC, with an emphasis on events being **useful** and **exciting**.
 
-**Technology**: but not just web technology, and not just for technologists.
+About **technology** &mdash; but not just web technology, and not just for technologists.
 
 The idea is more of a "club" than a "meetup". It'd be nice to have a budget (but without requiring dues), and to focus on practical outcomes.
 
