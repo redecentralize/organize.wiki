@@ -1,15 +1,17 @@
 ### A Decentralization Club in Washington, DC
 
-I'm interested in starting a group on DC'd tech in DC, with an emphasis on events being **useful** and **exciting** (as opposed to just "interesting").
+I'm interested in starting a group on DC'd tech in DC, with an emphasis on events being **useful** and **exciting**. 
 
-The idea is more of a "club" than a "meetup". It'd be nice to have a budget, and to focus on practical outcomes.
+Technology: but not just web technology, and not just for technologists.
+
+The idea is more of a "club" than a "meetup". It'd be nice to have a budget (but without requiring dues), and to focus on practical outcomes.
 
 What we could do:
 
 * Workshops on using decentralized tech for privacy/ownership, such as:
-  * self-hosting and encrypting email
   * setting up self-hosted alternatives to cloud services (e.g. [Piwik](http://piwik.org/) for analytics, [Tarsnap](http://www.tarsnap.com/) for backups, [Etherpad Lite](https://github.com/ether/etherpad-lite) for collaboration)
-  * even just registering domains and setting up a simple website for yourself
+  * encrypting email now and then (or all the time)
+  * registering domains and setting up a simple website for yourself
 * Having people speak about their projects
 * Usability testing, both informal and formal
 * Raising money for scholarships to send the right people to conferences and speaking opportunities
