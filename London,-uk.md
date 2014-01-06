@@ -17,6 +17,7 @@ Current lightning talks:
 Lightning talks that would be awesome:
 * Mass adoption campaigns - how do we get everyone to switch from say gmail to mailpile or try self hosting?
 * Describe an alternative (to gmail, dropbox, facebook, twitter, etc) you’ve tried out and what worked, what didn’t. What is missing to make you switch? What could make it a mass used product?
+* Ambitious crazy targets for redecentralize in 2014!
 
 #### February 4th
 * Some practical things to MAKE STUFF HAPPEN activity
