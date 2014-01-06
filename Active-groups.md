@@ -11,6 +11,7 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 * [[Cape Town, South Africa]]
 * [[Paris, France]]
 * [[Dublin, Ireland]]
+* [[Washington, DC, USA]]
 
 (add a new entry here to find others in your city or area)
 
