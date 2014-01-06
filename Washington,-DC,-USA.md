@@ -8,7 +8,7 @@ What we could do:
 
 * Workshops on using decentralized tech for privacy/ownership, such as:
   * self-hosting and encrypting email
-  * transitioning from cloud- to self-hosted services (e.g. Google Analytics to [Piwik](http://piwik.org/))
+  * setting up self-hosted alternatives to cloud services (e.g. [Piwik](http://piwik.org/) for analytics, [Tarsnap](http://www.tarsnap.com/) for backups, [Etherpad Lite](https://github.com/ether/etherpad-lite) for collaboration)
   * even just registering domains and setting up a simple website for yourself
 * Having people speak about their projects and the issues they face
 * Usability testing, both informal and formal
