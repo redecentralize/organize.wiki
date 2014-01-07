@@ -13,6 +13,7 @@ I'd like to see this group strengthen the community and its projects by encourag
 * Workshops on using decentralized tech for privacy/ownership, such as:
   * setting up self-hosted alternatives to cloud services (e.g. [Piwik](http://piwik.org/) for analytics, [Tarsnap](http://www.tarsnap.com/) for backups, [Etherpad Lite](https://github.com/ether/etherpad-lite) for collaboration)
   * developing with [WebRTC](http://www.webrtc.org/)
+  * getting involved in mesh networking software/hardware/communities
   * encrypting email now and then (or all the time)
   * registering domains and setting up a simple website for yourself
 * Having people speak about their projects
