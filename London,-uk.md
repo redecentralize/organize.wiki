@@ -12,7 +12,8 @@ Current lightning talks:
 * Smari: How to do information security at the several billion people scale
 * OR Social Networking for non-Sociopaths
 * Nick: Peer to peer platforming
-* Malcolm: Why I'm at this meeting. My New Year's resolution to re-decentralize.
+* Malcolm: Why I'm at this meeting. My New Year's resolution to re-decentralize
+* You: add talk here!
 
 Lightning talks that would be awesome:
 * Mass adoption campaigns - how do we get everyone to switch from say gmail to mailpile or try self hosting?
