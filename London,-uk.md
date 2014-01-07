@@ -13,6 +13,7 @@ Current lightning talks:
 * OR Social Networking for non-Sociopaths
 * Nick: Peer to peer platforming
 * Malcolm: Why I'm at this meeting. My New Year's resolution to re-decentralize
+* Mike: YaCy - initial thoughts and opportunities
 * You: add talk here!
 
 Lightning talks that would be awesome:
