@@ -5,3 +5,5 @@ To join, send an email to [redecentralize@librelist.com](mailto:redecentralize@l
 To then post to the list, send an email to the same address.
 
 You can [browse the archives](http://librelist.com/browser/redecentralize/), or [get them as JSON](http://librelist.com/archives/redecentralize/).
+
+If you ever want to unsubscribe from the list, you should send a blank email to  [redecentralize-unsubscribe@librelist.com](mailto:redecentralize-unsubscribe@librelist.com).
