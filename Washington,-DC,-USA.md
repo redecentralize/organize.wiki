@@ -24,6 +24,6 @@ I'd like to see this group strengthen the community and its projects by encourag
 
 ### People
 
-[Eric Mill](https://twitter.konklone) - [email](mailto:eric@konklone.com)
+[Eric Mill](https://twitter.konklone) - [eric@konklone.com](mailto:eric@konklone.com)
 
 If you're interested in helping, get in touch.
