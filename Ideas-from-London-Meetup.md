@@ -2,6 +2,8 @@ At the last London meetup we asked attendees to add ideas/notes/insults to post-
 
 ## Activities Redecentralize should be doing
 
+* Join the [W3C Federated Social Web Community Group](http://www.w3.org/community/fedsocweb/)
+
 * Track usage responsibly - Analytics without Google - Piwik?
 
 * Organise GPG Keysigning
