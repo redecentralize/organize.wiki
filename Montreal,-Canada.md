@@ -4,8 +4,8 @@ To connect with individuals interested in decentralization technology, to promot
 Connecter avec les gens qui sont interessés par la technologie décentralisée, promouvoir l'adoption de la technologie décentralisée à Montréal, et aider le développement des logiciels décentralisés d'ici.
 
 ### People
-Jacob Cook ([Github](https://github.com/jacook), [Contact](mailto:jacob@jcook.cc))
-Marc Laporte [Tiki Suite](https://suite.tiki.org/Tiki+Suite)
+* Jacob Cook ([Github](https://github.com/jacook), [Contact](mailto:jacob@jcook.cc))
+* Marc Laporte [Tiki Suite](https://suite.tiki.org/Tiki+Suite)
 
 ### Issues
 * Finding eager participants (contact Jacob above if you are interested in starting a meetup)
