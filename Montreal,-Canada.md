@@ -5,7 +5,7 @@ Connecter avec les gens qui sont interessés par la technologie décentralisée,
 
 ### People
 * Jacob Cook ([Github](https://github.com/jacook), [Contact](mailto:jacob@jcook.cc))
-* Marc Laporte [Tiki Suite](https://suite.tiki.org/Tiki+Suite)
+* Marc Laporte ([Tiki Suite](https://suite.tiki.org/Tiki+Suite))
 
 ### Issues
 * Finding eager participants (contact Jacob above if you are interested in starting a meetup)
