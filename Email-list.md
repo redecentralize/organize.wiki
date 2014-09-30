@@ -1,6 +1,6 @@
 We have one public email list for all organization of the swarm. Post things you're doing, or things you've found, or things that are happening here.
 
-To join, send an email to [redecentralize@librelist.com](mailto:redecentralize@librelist.com)
+To join, send an email to [redecentralize-subscribe@librelist.com](mailto:redecentralize-subscribe@librelist.com)
 
 To then post to the list, send an email to the same address.
 
