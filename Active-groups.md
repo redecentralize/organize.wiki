@@ -12,6 +12,7 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 * [[Paris, France]]
 * [[Dublin, Ireland]]
 * [[Washington, DC, USA]]
+* [[Berlin, Germany]]
 
 (add a new entry here to find others in your city or area)
 
