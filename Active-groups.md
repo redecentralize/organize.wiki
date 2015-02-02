@@ -13,6 +13,7 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 * [[Dublin, Ireland]]
 * [[Washington, DC, USA]]
 * [[Berlin, Germany]]
+* [[Ubud, Bali, Indonesia]]
 
 (add a new entry here to find others in your city or area)
 
