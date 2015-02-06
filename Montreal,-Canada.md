@@ -11,3 +11,6 @@ Connecter avec les gens qui sont interessés par la technologie décentralisée,
 ### Issues
 * Finding eager participants (contact Jacob above if you are interested in starting a meetup)
 * TBA
+
+### Proposed event
+Wednesday February 11th 2015 [Homebrew-Website-Club](https://indiewebcamp.com/events/2015-02-11-homebrew-website-club)
