@@ -13,4 +13,4 @@ Connecter avec les gens qui sont interessés par la technologie décentralisée,
 * TBA
 
 ### Proposed event
-Wednesday February 11th 2015 [Homebrew-Website-Club](https://indiewebcamp.com/events/2015-02-11-homebrew-website-club)
+Wednesday February 11th 2015 [Homebrew-Website-Club (main)](https://indiewebcamp.com/events/2015-02-11-homebrew-website-club) and [local](http://robin.millette.info/cswfm-2015-02-11).
