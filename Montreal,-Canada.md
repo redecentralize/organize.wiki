@@ -7,6 +7,7 @@ Connecter avec les gens qui sont interessés par la technologie décentralisée,
 * Jacob Cook ([Github](https://github.com/jacook), [Contact](mailto:jacob@jcook.cc))
 * Marc Laporte ([Tiki Suite](https://suite.tiki.org/Tiki+Suite))
 * Robin Millette ([Github](https://github.com/millette)), slowly indiewebbing at [robin.millette.info](http://robin.millette.info/indie-fed-web)
+* Antoine Beaupré ([anarc.at](http://anarc.at])
 
 ### Issues
 * Finding eager participants (contact Jacob above if you are interested in starting a meetup)
