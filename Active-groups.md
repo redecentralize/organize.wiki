@@ -10,6 +10,7 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 * [[Montreal, Canada]]
 * [[Cape Town, South Africa]]
 * [[Paris, France]]
+* [[Lausanne, Suisse]]
 * [[Dublin, Ireland]]
 * [[Washington, DC, USA]]
 * [[Berlin, Germany]]
