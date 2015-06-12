@@ -15,6 +15,7 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 * [[Washington, DC, USA]]
 * [[Berlin, Germany]]
 * [[Ubud, Bali, Indonesia]]
+* [[The Hague, The Netherlands]]
 
 (add a new entry here to find others in your city or area)
 
