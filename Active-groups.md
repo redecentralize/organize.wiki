@@ -2,21 +2,21 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 
 ## Groups in a particular physical place in the world
 
-* [[London, UK]]
-* [[Liverpool, UK]]
-* [[Boulder, USA]]
-* [[Los Angeles Metro / Orange County, USA]]
-* [[Valencia, Spain]]
-* [[Montreal, Canada]]
-* [[Cape Town, South Africa]]
-* [[Paris, France]]
-* [[Lausanne, Suisse]]
-* [[Dublin, Ireland]]
-* [[Washington, DC, USA]]
-* [[Berlin, Germany]]
-* [[Ubud, Bali, Indonesia]]
-* [[The Hague, The Netherlands]]
 * [[Austin, Texas]]
+* [[Berlin, Germany]]
+* [[Boulder, USA]]
+* [[Cape Town, South Africa]]
+* [[Dublin, Ireland]]
+* [[The Hague, The Netherlands]]
+* [[Lausanne, Suisse]]
+* [[Liverpool, UK]]
+* [[London, UK]]
+* [[Los Angeles Metro / Orange County, USA]]
+* [[Montreal, Canada]]
+* [[Paris, France]]
+* [[Ubud, Bali, Indonesia]]
+* [[Valencia, Spain]]
+* [[Washington, DC, USA]]
 
 (add a new entry here to find others in your city or area)
 
