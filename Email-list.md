@@ -1,4 +1,4 @@
-We have one public email list for all organization of the swarm. Post things you're doing, or things you've found, or things that are happening here.
+We have one public email list for discussion about redecentralization. Post things you're doing, or things you've found, or things that are happening here.
 
 To join, send an email to [redecentralize-subscribe@librelist.com](mailto:redecentralize-subscribe@librelist.com)
 
