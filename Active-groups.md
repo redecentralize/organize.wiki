@@ -9,6 +9,7 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 * [[Dublin, Ireland]]
 * [[The Hague, The Netherlands]]
 * [[Lausanne, Suisse]]
+* [[Lisbon, Portugal]]
 * [[Liverpool, UK]]
 * [[London, UK]]
 * [[Los Angeles Metro / Orange County, USA]]
