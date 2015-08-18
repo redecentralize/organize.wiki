@@ -1,0 +1,1 @@
+See [Lisbon group blog posts](http://redecentralize.bat/local/lisbon/)
