@@ -7,6 +7,10 @@ This is where the swarm of people that comprise Redecentralize.org organize ours
 3. Check out the ideas from the [[Ideas from London Meetup]]
 4. #redecentralize on irc.freenet.net ?
 
+## Interesting projects
+
+1. [twtxt](https://github.com/buckket/twtxt): Decentralised, minimalist microblogging service for hackers.
+
 ## Remember...
 
 If you're not sure how something is done, go do it to set the way! As a first pass, we run things as described in [Swarmwise](http://falkvinge.net/2013/02/14/swarmwise-the-tactical-manual-to-changing-the-world-chapter-one/).
