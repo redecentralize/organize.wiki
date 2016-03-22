@@ -10,7 +10,7 @@ This is where the swarm of people that comprise Redecentralize.org organize ours
 ## Interesting projects
 
 1. [twtxt](https://github.com/buckket/twtxt): Decentralised, minimalist microblogging service for hackers.
-2. [Redechecklist]: A set of checklists for DC software projects to ensure they have covered all of their bases.
+2. [[Redechecklist]]: A set of checklists for DC software projects to ensure they have covered all of their bases.
 
 ## Remember...
 
