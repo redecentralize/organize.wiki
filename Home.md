@@ -6,6 +6,7 @@ This is where the swarm of people that comprise Redecentralize.org organize ours
 2. Join one of the [[Active Groups]]
 3. Check out the ideas from the [[Ideas from London Meetup]]
 4. #redecentralize on irc.freenet.net ?
+5. Improve the [List of all Decentralization Projects](https://github.com/redecentralize/alternative-internet)
 
 ## Interesting projects
 
