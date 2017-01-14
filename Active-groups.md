@@ -14,6 +14,7 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 * [[London, UK]]
 * [[Los Angeles Metro / Orange County, USA]]
 * [[Montreal, Canada]]
+* [[Madrid, Spain]]
 * [[Paris, France]]
 * [[Ubud, Bali, Indonesia]]
 * [[Valencia, Spain]]
