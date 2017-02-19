@@ -24,3 +24,5 @@ Deliberately vague on the definition of "good enough". Francis intends to be a b
 * Working Android and iOS apps available
 * Actually installs and runs and does its job relatively easily
 * There's a small community using it day to day for real 
+* It's actually useful
+* It feels good quality
