@@ -1,8 +1,8 @@
 # Mission
 
-Let people know when a decentralized network product reaches the stage where you can use it.
+Help people know when decentralized network products reach the stage where they can be used in everyday life.
 
-# How
+# Service description
 
 Email subscription to be notified when a new product is good enough.
 
