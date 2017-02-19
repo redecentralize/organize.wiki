@@ -1,4 +1,4 @@
-This is where the swarm of people that comprise Redecentralize.org organize ourselves.
+This is where the people that comprise Redecentralize.org organize ourselves.
 
 ## Start here...
 
