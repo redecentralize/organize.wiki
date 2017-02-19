@@ -9,6 +9,12 @@ The interviews appear <a href="http://redecentralize.org/interviews">on our webs
 * Francis and Ira do interviews.
 * Ira is getting transcripts added.
 
+## Transcripts
+
+We make written transcripts of all our videos, as lots of people prefer to read than watch.
+
+Ask on the [[Email list]] if you'd like to help.
+
 ## Issues
 
 Should this group also include interviewing product, marketing and business people who have a decentralized project? If so what should we call it?
