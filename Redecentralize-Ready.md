@@ -17,10 +17,10 @@ Mail includes a very short review with good and bad points about the product.
 
 # Criteria for "good enough"
 
-Deliberately vague on the definition of "good enough". Francis intends to be a benevolent dictator about this.
+Deliberately vague on the definition of "good enough". Francis intends to be a benevolent dictator about this. These are some key factors:
 
-* Has launched
-* Home page clearer describes what it is in a way any consumer might understand
-* Android and iOS apps that work
+* Product has shipped
+* Home page has clear description of what it is in a way any consumer might understand
+* Working Android and iOS apps available
 * Actually installs and runs and does its job relatively easily
 * There's a small community using it day to day for real 
