@@ -26,8 +26,5 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 ## Groups for a specific project or activity
 
 * [[Interviews]]
-* [[Transcripts]]
-* [[Assessing projects]]
-* [[Translations]]
 * [[Blog posts]]
 * [[Group: Core Marketing]]
