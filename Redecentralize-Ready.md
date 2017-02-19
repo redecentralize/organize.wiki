@@ -4,9 +4,11 @@ Help people know when decentralized network products reach the stage where they 
 
 # Service
 
-Email subscription to be notified when a new product is good enough.
+Form to sign up to be notified by email.
 
-Irregular hand written email, each time a product is found and tested which passes the threshold. Mail includes a very short review with good and bad points about the product.
+Irregular hand written email, each time a product is found and tested which passes the threshold of "good enough".
+
+Mail includes a very short review with good and bad points about the product.
 
 # People
 
