@@ -2,7 +2,7 @@
 
 Help people know when decentralized network products reach the stage where they can be used in everyday life.
 
-# Service description
+# Service
 
 Email subscription to be notified when a new product is good enough.
 
