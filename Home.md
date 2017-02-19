@@ -4,11 +4,12 @@ This is where the swarm of people that comprise Redecentralize.org organize ours
 
 1. Subscribe to the [[Email List]]
 2. Join one of the [[Active Groups]]
-3. Check out the ideas from the [[Ideas from London Meetup]]
-4. #redecentralize on irc.freenet.net ?
-5. Improve the [List of all Decentralization Projects](https://github.com/redecentralize/alternative-internet)
+3. Improve the [List of all Decentralization Projects](https://github.com/redecentralize/alternative-internet)
+4. Check out the ideas from the [[Ideas from London Meetup]]
+5. #redecentralize on irc.freenet.net ?
 
-## Interesting projects
+
+## Resources
 
 1. [[Redechecklist]]: A set of checklists for DC software projects to ensure they have covered all of their bases.
 
