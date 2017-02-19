@@ -1,5 +1,11 @@
 Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" sections at the top. And whatever else you find useful.
 
+## Groups for a specific project or activity
+
+* [[Interviews]]
+* [[Ready]]
+* [[Core Marketing]]
+
 ## Groups in a particular physical place in the world
 
 * [[Austin, Texas]]
@@ -26,5 +32,5 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 ## Groups for a specific project or activity
 
 * [[Interviews]]
-* [[Blog posts]]
-* [[Group: Core Marketing]]
+* [[Ready]]
+* [[Core Marketing]]
