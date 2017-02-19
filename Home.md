@@ -13,6 +13,6 @@ This is where the people that comprise Redecentralize.org organize ourselves.
 
 1. [[Redechecklist]]: A set of checklists for DC software projects to ensure they have covered all of their bases.
 
-## Remember...
+## We are you...
 
 If you're not sure how something is done, go do it to set the way!
