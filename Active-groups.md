@@ -3,7 +3,7 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 ## Groups for a specific project or activity
 
 * [[Interviews]]
-* [[Ready]]
+* [[Redecentralize Ready]]
 * [[Core Marketing]]
 
 ## Groups in a particular physical place in the world
