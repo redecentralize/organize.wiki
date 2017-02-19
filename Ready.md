@@ -6,14 +6,14 @@ Let people know when a decentralized network product reaches the stage where you
 
 Email subscription to be notified when a new product is good enough.
 
-The mail will include a very short review with good and bad points about the product.
+Irregular hand written email, each time a product is found and tested which passes the threshold. Mail includes a very short review with good and bad points about the product.
 
 # People
 
 * David had the idea
 * Francis is up for writing the mails
 
-# Good
+# Criteria for "good enough"
 
 Deliberately vague on the definition of "good enough". Francis intends to be a benevolent dictator about this.
 
