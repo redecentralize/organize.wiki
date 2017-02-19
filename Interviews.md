@@ -13,7 +13,7 @@ The interviews appear <a href="http://redecentralize.org/interviews">on our webs
 
 We make written transcripts of all our videos, as lots of people prefer to read than watch.
 
-Ask on the [[Email list]] if you'd like to help.
+Just start transcribing a video that doesn't already have a transcription! Tell us on the [[Email list]] when it's ready to go on the website.
 
 ## Issues
 
