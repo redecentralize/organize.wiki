@@ -3,7 +3,7 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 ## Groups for a specific project or activity
 
 * [[Interviews]]
-* [[Redecentralize Ready]]
+* [[Redecentralize Radar]]
 * [[Core Marketing]]
 
 ## Groups in a particular physical place in the world
@@ -28,9 +28,3 @@ Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" s
 * [[Alexandria, Egypt]]
 
 (add a new entry here to find others in your city or area)
-
-## Groups for a specific project or activity
-
-* [[Interviews]]
-* [[Ready]]
-* [[Core Marketing]]
