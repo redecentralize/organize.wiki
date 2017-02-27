@@ -7,11 +7,14 @@ This is where the people that comprise Redecentralize.org organize ourselves.
 3. Improve the [List of all Decentralization Projects](https://github.com/redecentralize/alternative-internet)
 4. Chat at <a href="https://riot.im/app/#/room/#redecentralize:matrix.org">#redecentralize:matrix.org</a> using Riot
 
+## We are you...
+
+If you're not sure how something is done, go do it to set the way!
+
 ## Resources
+
+Add anything new here.
 
 1. [[Redechecklist]]: A set of checklists for DC software projects to ensure they have covered all of their bases.
 2. [[Ideas from London Meetup]]: A list of ideas from the meeting.
 
-## We are you...
-
-If you're not sure how something is done, go do it to set the way!
