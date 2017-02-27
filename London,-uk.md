@@ -6,6 +6,9 @@ Organised by Ira ([shevski](https://twitter.com/shevski)). Next one on 7th Jan a
 Want to help? Get in touch!
 
 ### Meetups
+
+See our Eventbrite https://www.eventbrite.co.uk/o/redecentralizeorg-4768156077
+
 #### January 7th
 Current lightning talks:
 * Ira: Why decentralize? Some stories to shake people up.
