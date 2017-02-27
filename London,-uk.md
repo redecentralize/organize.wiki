@@ -15,7 +15,7 @@ Organised by Ira ([shevski](https://twitter.com/shevski)). Want to help? Get in 
 
 ## Previous meetups
 
-#### January 7th
+### January 7th
 Current lightning talks:
 * Ira: Why decentralize? Some stories to shake people up.
 * Smari: How to do information security at the several billion people scale
@@ -25,5 +25,5 @@ Current lightning talks:
 * Mike: YaCy - initial thoughts and opportunities
 * You: add talk here!
 
-#### February 4th
+### February 4th
 * Some practical things to MAKE STUFF HAPPEN activity
