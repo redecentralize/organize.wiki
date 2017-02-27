@@ -1,5 +1,5 @@
 ### Mission
-To connect, discuss, learn and scheme all things decentralized! Meetups will be on the first Tuesday of every month.
+To connect, discuss, learn and scheme all things decentralized! Meetups are on the first Tuesday of every month.
 
 ### Meetups
 See [our Eventbrite](https://www.eventbrite.co.uk/o/redecentralizeorg-4768156077).
