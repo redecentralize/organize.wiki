@@ -10,6 +10,7 @@ This is where the people that comprise Redecentralize.org organize ourselves.
 ## Resources
 
 1. [[Redechecklist]]: A set of checklists for DC software projects to ensure they have covered all of their bases.
+2. [[Ideas from London Meetup]]: A list of ideas from the meeting.
 
 ## We are you...
 
