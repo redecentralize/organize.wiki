@@ -1,8 +1,8 @@
 ### Mission
 To connect, discuss, learn and scheme all things decentralized! Meetups are on the first Tuesday of every month.
 
-### Meetups
-See [our Eventbrite](https://www.eventbrite.co.uk/o/redecentralizeorg-4768156077).
+### Meetup dates and locations
+See [our Eventbrite page](https://www.eventbrite.co.uk/o/redecentralizeorg-4768156077).
 
 ### People
 Organised by Ira ([shevski](https://twitter.com/shevski)). Want to help? Get in touch!
