@@ -1,4 +1,4 @@
-Edit this wiki to add a new group. Start with "Mission", "People" and "Issues" sections at the top. And whatever else you find useful.
+Edit this wiki to add a new subgroup doing whatever you fancy decentralized. Start with "Mission", "People" and "Issues" sections at the top. And whatever else you find useful.
 
 ## Groups for a specific project or activity
 
