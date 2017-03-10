@@ -1,4 +1,8 @@
-## Groups in a particular physical place in the world
+## Recently active
+
+* [[London, UK]]
+
+## Nascent groups
 
 * [[Austin, Texas]]
 * [[Berlin, Germany]]
@@ -9,7 +13,6 @@
 * [[Lausanne, Suisse]]
 * [[Lisbon, Portugal]]
 * [[Liverpool, UK]]
-* [[London, UK]]
 * [[Los Angeles Metro / Orange County, USA]]
 * [[Montreal, Canada]]
 * [[Madrid, Spain]]
