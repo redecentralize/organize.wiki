@@ -7,6 +7,12 @@ See [our Eventbrite page](https://www.eventbrite.co.uk/o/redecentralizeorg-47681
 ### People
 Organised by Ira ([shevski](https://twitter.com/shevski)). Want to help? Get in touch!
 
+## Possible speakers
+
+(add yourself with a contact link if you want to speak!)
+
+* Jack Kleeman of Duo Money in Cambridge
+
 ## Lightning talks that would be awesome
 
 * Mass adoption campaigns - how do we get everyone to switch from say gmail to mailpile or try self hosting?
