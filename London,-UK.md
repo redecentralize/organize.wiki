@@ -13,7 +13,7 @@ Organised by Ira ([shevski](https://twitter.com/shevski)). Want to help? Get in 
 * Describe an alternative (to gmail, dropbox, facebook, twitter, etc) you’ve tried out and what worked, what didn’t. What is missing to make you switch? What could make it a mass used product?
 * Ambitious crazy targets for redecentralize in 2014!
 
-## Previous meetups
+## Some previous meetup content brainstorming
 
 ### January 7th
 Current lightning talks:
