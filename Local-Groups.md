@@ -17,6 +17,7 @@
 * [[Montreal, Canada]]
 * [[Madrid, Spain]]
 * [[Paris, France]]
+* [[San Francisco, CA, USA]]
 * [[Ubud, Bali, Indonesia]]
 * [[Valencia, Spain]]
 * [[Washington, DC, USA]]
