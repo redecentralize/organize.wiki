@@ -12,6 +12,7 @@ Organised by Ira ([shevski](https://twitter.com/shevski)). Want to help? Get in 
 (add yourself with a contact link if you want to speak!)
 
 * Jack Kleeman of Duo Money in Cambridge
+* Boris Rybalkin from Syncloud http://syncloud.org/team.html
 
 ## Lightning talks that would be awesome
 
