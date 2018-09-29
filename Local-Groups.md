@@ -22,5 +22,6 @@
 * [[Valencia, Spain]]
 * [[Washington, DC, USA]]
 * [[Alexandria, Egypt]]
+* [[Sidoarjo, East Java, Indonesia]]
 
 (add a new entry here to find others in your city or area)
