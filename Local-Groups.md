@@ -6,6 +6,7 @@
 
 * [[Austin, Texas]]
 * [[Berlin, Germany]]
+* [[Hamburg, Germany]]
 * [[Boulder, USA]]
 * [[Cape Town, South Africa]]
 * [[Dublin, Ireland]]
