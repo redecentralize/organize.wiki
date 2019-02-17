@@ -5,7 +5,7 @@ Connecting with others interested in redecentralization (if that's a word). Talk
 # People
 
 * [mmoya](https://github.com/mmoya) (speaks spanish and english)
-* [thearcproject] (https://gitlab.com/thearcproject/) (speaks English) @adinfinitum@social.coop
+* [thearcproject](https://gitlab.com/thearcproject/) (speaks English) @adinfinitum@social.coop
 # Issues
 
 * Finding people
