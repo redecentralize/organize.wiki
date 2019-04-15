@@ -7,7 +7,7 @@ Decentralizing
 
 # Members
 
-Started by [@techny](https://www.linkedin.com/in/taekhoon-kim-89511332/).
+[techny](https://www.linkedin.com/in/taekhoon-kim-89511332/).
 
 # Meet-ups
 
