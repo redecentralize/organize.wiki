@@ -24,5 +24,6 @@
 * [[Washington, DC, USA]]
 * [[Alexandria, Egypt]]
 * [[Sidoarjo, East Java, Indonesia]]
+* [[Seoul, Korea]]
 
 (add a new entry here to find others in your city or area)
