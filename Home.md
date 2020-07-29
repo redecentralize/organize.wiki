@@ -5,7 +5,7 @@ This is where the people that comprise Redecentralize.org organize ourselves.
 1. Subscribe to the [[Email List]]
 2. Find [[Local Groups]] near you
 3. Improve the [List of all Decentralization Projects](https://github.com/redecentralize/alternative-internet)
-4. Chat at <a href="https://riot.im/app/#/room/#redecentralize:matrix.org">#redecentralize:matrix.org</a> using Riot
+4. Chat at <a href="https://app.element.io/#/room/#redecentralize:matrix.org">#redecentralize:matrix.org</a> using Element (was Riot)
 5. Help organise in one of our [[Active Projects]]
 
 ## We are you...
